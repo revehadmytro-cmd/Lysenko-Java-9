@@ -1,0 +1,1 @@
+Anastasia,25\nOksana,20\nRoman,17\n

@@ -1,0 +1,1 @@
+Olena,21\nPetro,18\nMykola,23\n
